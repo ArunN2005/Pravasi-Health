@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "district_id": "mumbai" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[72.65, 18.85], [72.98, 18.85], [72.98, 19.28], [72.65, 19.28], [72.65, 18.85]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": "delhi" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.84, 28.4], [77.36, 28.4], [77.36, 28.95], [76.84, 28.95], [76.84, 28.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": "bengaluru" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.36, 12.82], [77.82, 12.82], [77.82, 13.2], [77.36, 13.2], [77.36, 12.82]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": "hyderabad" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[78.2, 17.2], [78.7, 17.2], [78.7, 17.7], [78.2, 17.7], [78.2, 17.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": "chennai" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.05, 12.82], [80.39, 12.82], [80.39, 13.23], [80.05, 13.23], [80.05, 12.82]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": "unknown-district" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[79.0, 22.0], [79.8, 22.0], [79.8, 22.8], [79.0, 22.8], [79.0, 22.0]]]
+      }
+    }
+  ]
+}
